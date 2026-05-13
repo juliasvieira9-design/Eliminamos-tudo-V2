@@ -1,0 +1,85 @@
+:root {
+    --sage: #a1b5ae;
+    --peach: #ffc1a1;
+    --sand: #f4eee8;
+    --dark: #5a5a5a;
+    --soft-blue: #6d92f0;
+}
+
+body {
+    background-color: var(--soft-blue);
+    font-family: 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 60px 0;
+    color: var(--dark);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav {
+    width: 860px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.card-moderno {
+    background: white;
+    width: 900px;
+    border-radius: 25px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.lado-texto {
+    background-color: var(--sage);
+    width: 45%;
+    padding: 60px;
+    color: white;
+}
+
+.lado-texto h1 { font-size: 2.8rem; margin: 0; line-height: 1.1; font-weight: 300; }
+
+.contato-clean { display: flex; flex-direction: column; gap: 10px; margin-top: 30px; }
+
+.contato-clean input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+.contato-clean input::placeholder { color: rgba(255,255,255,0.7); }
+
+.btn-pêssego {
+    background-color: var(--peach);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-pêssego:hover { filter: brightness(1.1); }
+
+.lado-imagem { width: 55%; }
+.lado-imagem img { width: 100%; height: 100%; object-fit: cover; }
+
+.secao-inferior {
+    width: 900px;
+    background: white;
+    margin-top: 40px;
+    padding: 60px;
+    display: flex;
+    border-radius: 25px;
+}
+
+.texto-inferior { width: 50%; }
+.img-inferior { width: 50%; text-align: right; }
+.img-inferior img { width: 80%; border-radius: 15px; }
